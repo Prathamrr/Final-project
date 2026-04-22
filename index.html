@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Productivity Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📘 Productivity Dashboard</h1>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <main>
+
+    <!-- Task Input -->
+    <section class="card">
+      <h2>Add Task</h2>
+      <input type="text" id="taskInput" placeholder="Enter task...">
+      <input type="date" id="dateInput">
+      <button id="addTaskBtn">Add Task</button>
+    </section>
+
+    <!-- Task List -->
+    <section class="card">
+      <h2>Your Tasks</h2>
+      <ul id="taskList"></ul>
+    </section>
+
+    <!-- Notes -->
+    <section class="card">
+      <h2>Notes</h2>
+      <textarea id="notes" placeholder="Write notes..."></textarea>
+    </section>
+
+    <!-- Progress -->
+    <section class="card">
+      <h2>Progress</h2>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <p id="progressText"></p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
